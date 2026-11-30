@@ -1,16 +1,34 @@
-## Hi there 👋
+# Sveiki! Aš esu Vydas Ivanauskas 👋
 
-<!--
-**vydasiv/vydasiv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT inžinierius** iš Vilniaus, Lietuva 🇱🇹. Specializuojuosi **Linux** sistemų administravime, duomenų bazių valdyme ir praktinių verslo bei finansų aplikacijų kūrime naudojant **Python**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Išskirtiniai projektai
+
+#### 📊 [A2-buhalterija](https://github.com/vydasiv/A2-buhalterija)
+Pilnai užbaigta asmeninių finansų ir dvejybinės buhalterinės apskaitos darbalaukio programa, skirta **Linux** operacinėms sistemoms.
+* **Technologijos:** `Python`, `PySide6 (Qt)`, `SQLite`, `Linux`
+* **Funkcionalumas:** Automatizuotas *Swedbank CSV* išrašų importas, dublikatų kontrolė, automatinės kategorizavimo taisyklės, Bendrasis žurnalas (D/K balansavimas), mokėjimų skaidymas bei 12 mėnesių laikotarpio uždarymas.
+
+#### 🌐 [Naujienu_portalas](https://github.com/vydasiv/Naujienu_portalas)
+Naujienų portalo vartotojo sąsaja ir struktūra, sukurta taikant šiuolaikinius tinklalapių kūrimo standartus ir SCRUM metodiką.
+* **Technologijos:** `HTML5`, `CSS3`
+
+---
+
+### 🛠️ Technologijų krepšelis (Tech Stack)
+
+* **Operacinės sistemos:** Linux (sistemų administravimas, automatizavimas, aplinkos paruošimas)
+* **Programavimas:** Python, HTML5, CSS3
+* **Grafinės sąsajos (GUI):** PySide6 / Qt
+* **Duomenų bazės:** SQLite, SQL
+* **Įrankiai ir metodikos:** Git, GitHub, SCRUM
+
+---
+
+### 📫 Kontaktai
+
+* **Vieta:** Vilnius, Lietuva
+* **GitHub:** [@vydasiv](https://github.com/vydasiv)
+

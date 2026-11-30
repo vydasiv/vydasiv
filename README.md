@@ -16,6 +16,7 @@ Naujienų portalo vartotojo sąsaja ir struktūra, sukurta taikant šiuolaikiniu
 * **Technologijos:** `HTML5`, `CSS3`
 
 #### 🇱🇹 [Lietuvos-paminejimai-metrasciuose](https://github.com/vydasiv/Lietuvos-paminejimai-metrasciuose)
+Istorinių duomenų apie Lietuvos paminėjimus senuosiuose metraščiuose paieškos ir sisteminimo projektas
 ---
 
 ### 🛠️ Technologijų krepšelis (Tech Stack)
@@ -23,7 +24,7 @@ Naujienų portalo vartotojo sąsaja ir struktūra, sukurta taikant šiuolaikiniu
 * **Operacinės sistemos:** Linux (sistemų administravimas, automatizavimas, aplinkos paruošimas)
 * **Programavimas:** Python, HTML5, CSS3
 * **Grafinės sąsajos (GUI):** PySide6 / Qt
-* **Duomenų bazės:** SQLite, MYSQL, MariaDB
+* **Duomenų bazės:** SQLite, MySQL, MariaDB
 * **Įrankiai ir metodikos:** Git, GitHub, SCRUM
 
 ---

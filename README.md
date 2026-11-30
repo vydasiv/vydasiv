@@ -17,6 +17,7 @@ Naujienų portalo vartotojo sąsaja ir struktūra, sukurta taikant šiuolaikiniu
 
 #### 🇱🇹 [Lietuvos-paminejimai-metrasciuose](https://github.com/vydasiv/Lietuvos-paminejimai-metrasciuose)
 Istorinių duomenų apie Lietuvos paminėjimus senuosiuose metraščiuose paieškos ir sisteminimo projektas
+
 ---
 
 ### 🛠️ Technologijų krepšelis (Tech Stack)

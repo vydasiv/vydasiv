@@ -22,7 +22,7 @@ Naujienų portalo vartotojo sąsaja ir struktūra, sukurta taikant šiuolaikiniu
 * **Operacinės sistemos:** Linux (sistemų administravimas, automatizavimas, aplinkos paruošimas)
 * **Programavimas:** Python, HTML5, CSS3
 * **Grafinės sąsajos (GUI):** PySide6 / Qt
-* **Duomenų bazės:** SQLite, SQL
+* **Duomenų bazės:** SQLite, MYSQL, MariaDB
 * **Įrankiai ir metodikos:** Git, GitHub, SCRUM
 
 ---
@@ -31,4 +31,5 @@ Naujienų portalo vartotojo sąsaja ir struktūra, sukurta taikant šiuolaikiniu
 
 * **Vieta:** Vilnius, Lietuva
 * **GitHub:** [@vydasiv](https://github.com/vydasiv)
+* vydasiv@gmail.com
 

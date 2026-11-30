@@ -15,6 +15,7 @@ Pilnai užbaigta asmeninių finansų ir dvejybinės buhalterinės apskaitos darb
 Naujienų portalo vartotojo sąsaja ir struktūra, sukurta taikant šiuolaikinius tinklalapių kūrimo standartus ir SCRUM metodiką.
 * **Technologijos:** `HTML5`, `CSS3`
 
+#### 🇱🇹 [Lietuvos-paminejimai-metrasciuose](https://github.com/vydasiv/Lietuvos-paminejimai-metrasciuose)
 ---
 
 ### 🛠️ Technologijų krepšelis (Tech Stack)

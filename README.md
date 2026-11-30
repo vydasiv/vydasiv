@@ -34,5 +34,5 @@ Istorinių duomenų apie Lietuvos paminėjimus senuosiuose metraščiuose paieš
 
 * **Vieta:** Vilnius, Lietuva
 * **GitHub:** [@vydasiv](https://github.com/vydasiv)
-* vydasiv@gmail.com
+* * ✉️ El. paštas: [vydasiv@gmail.com](mailto:vydasiv@gmail.com)
 

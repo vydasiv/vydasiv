@@ -4,7 +4,7 @@
 
 ---
 
-### 🚀 Išskirtiniai projektai
+### Projektai
 
 #### 📊 [A2-buhalterija](https://github.com/vydasiv/A2-buhalterija)
 Pilnai užbaigta asmeninių finansų ir dvejybinės buhalterinės apskaitos darbalaukio programa, skirta **Linux** operacinėms sistemoms.

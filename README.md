@@ -26,7 +26,7 @@ Istorinių duomenų apie Lietuvos paminėjimus senuosiuose metraščiuose paieš
 * **Programavimas:** Python, HTML5, CSS3
 * **Grafinės sąsajos (GUI):** PySide6 / Qt
 * **Duomenų bazės:** SQLite, MySQL, MariaDB
-* **Įrankiai ir metodikos:** Git, GitHub, SCRUM
+* **Įrankiai ir metodikos:** Git, GitHub, SCRUM, pytest, ruff ir pyflakes
 
 ---
 

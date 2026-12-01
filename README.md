@@ -1,4 +1,4 @@
-# Sveiki,
+Sveiki,
 
 esu Vydas Ivanauskas, **IT inžinierius** iš Vilniaus, Lietuva 🇱🇹. 
 Specializuojuosi **Linux** sistemų administravime, duomenų bazių valdyme ir praktinių verslo bei finansų aplikacijų kūrime naudojant **Python**.
